@@ -1,0 +1,9 @@
+[Focus Timer floating window]
+Description=Focus Timer - floating window always on top
+above=true
+aboverule=2
+title=Focus Timer — compact
+titlematch=1
+wmclass=org.abhi.FocusTimer
+wmclasscomplete=false
+wmclassmatch=1
